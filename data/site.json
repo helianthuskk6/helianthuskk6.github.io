@@ -14,8 +14,8 @@
   "hero": {
     "greeting": "早上好，中午好，晚上好。",
     "name": "helianthus",
-    "roles": ["InfoSec Student","迷子"],
-    "description": "图一乐网页",
+    "roles": ["illustrator","迷子"],
+    "description": "我爱看点百合和女声优，喜欢跑跑现地和画点插画，虽然我知道没有人看但还是欢迎您来",
     "primaryButton": { "text": "了解更多", "url": "about.html" },
     "secondaryButton": { "text": "Blog", "url": "blog.html" }
   },
@@ -51,6 +51,12 @@
         "title": "横滨MyGo!!!!!",
         "desc": ["首次MyGO!!!!!独立演出现地",
                   "PIA ARENA MM"]
+      },
+      {
+        "date": "2026.11.16 - 2026.11.17",
+        "title": "神户MyGo!!!!!",
+        "desc": ["关西好好玩，下次我还要来",
+                  "World Memorial Hall"]
       }
     ]
   },
